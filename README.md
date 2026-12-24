@@ -40,4 +40,4 @@ libs/           # 编译期依赖 jar（不发布）
 
 ## 许可
 
-MIT（见 `LICENSE`）。第三方来源见 `NOTICE.md`。
+MITNC-1.0（MIT + NO CLAUDE，见 `LICENSE`）。第三方来源见 `NOTICE.md`。

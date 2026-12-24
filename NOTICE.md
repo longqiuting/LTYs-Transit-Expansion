@@ -1,6 +1,6 @@
 # 第三方来源与许可声明（NOTICE）
 
-本仓库是 **LTE**（MTR 优化版）的独立工程，本体以 **MIT** 发布（见根目录 `LICENSE`）。
+本仓库是 **LTE**（MTR 优化版）的独立工程，本体以 **MITNC-1.0（MIT + NO CLAUDE，仅排除 Anthropic）** 发布（见根目录 `LICENSE`）。
 
 2026-11-22 从原项目（`longqiuting/mtr-external-lights`，仓库内置 id `lte`）拆分而来：
 **优化与连接器**留在本仓库，**装饰内容**（厦门系列方块 / PIDS / 屏蔽门 LCD / 时钟 / 装饰物件）随 LTED 仓库继续维护，
